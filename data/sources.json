@@ -1,0 +1,14 @@
+[
+ {"id":"empleos-publicos","name":"Empleos Públicos","url":"https://www.empleospublicos.cl/","type":"laboral","state":"candidate","use":"Cargos y bases; revisar fechas, requisitos y documentos"},
+ {"id":"bne","name":"Bolsa Nacional de Empleo","url":"https://www.bne.cl/","type":"laboral","state":"candidate","use":"Empleos y perfiles"},
+ {"id":"mercado-publico","name":"Mercado Público","url":"https://www.mercadopublico.cl/","type":"compra_publica","state":"candidate","use":"Bases, plazos, requisitos del proveedor"},
+ {"id":"chilecompra","name":"ChileCompra","url":"https://www.chilecompra.cl/","type":"compra_publica","state":"candidate","use":"Orientación y normativa oficial"},
+ {"id":"corfo","name":"Corfo","url":"https://www.corfo.cl/","type":"financiamiento","state":"candidate","use":"Convocatorias, innovación y emprendimiento"},
+ {"id":"sercotec","name":"Sercotec","url":"https://www.sercotec.cl/","type":"financiamiento","state":"candidate","use":"Apoyos y convocatorias de empresas"},
+ {"id":"datos-gob","name":"Datos abiertos Chile","url":"https://datos.gob.cl/","type":"necesidades","state":"candidate","use":"Datos y necesidades públicas"},
+ {"id":"bcn","name":"Biblioteca del Congreso Nacional","url":"https://www.bcn.cl/","type":"legislacion","state":"candidate","use":"Contrastar normativa y contexto legislativo"},
+ {"id":"mineduc","name":"Ministerio de Educación","url":"https://www.mineduc.cl/","type":"educacion","state":"candidate","use":"Currículo y política educativa"},
+ {"id":"chilevalora","name":"ChileValora","url":"https://chilevalora.cl/","type":"competencias","state":"candidate","use":"Perfiles y certificaciones; contrastar condiciones vigentes"},
+ {"id":"sence","name":"SENCE","url":"https://sence.gob.cl/","type":"competencias","state":"candidate","use":"Formación, trabajo y capacitación"},
+ {"id":"ine","name":"INE Chile","url":"https://www.ine.gob.cl/","type":"estadistica","state":"candidate","use":"Estadísticas y estudios sectoriales"}
+]

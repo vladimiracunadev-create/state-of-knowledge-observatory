@@ -1,0 +1,1397 @@
+{
+  "as_of": "2026-12-17",
+  "repositories": 78,
+  "preliminary": [
+    {
+      "id": "pre-law",
+      "name": "Derecho",
+      "state": "preliminary",
+      "area": "derecho",
+      "purpose": "Comprensión jurídica, obligaciones, relaciones laborales y regulación; no asesoría habilitante.",
+      "source": "Declaración del titular 2026-12-17"
+    },
+    {
+      "id": "pre-methodology",
+      "name": "Formación de metodólogos",
+      "state": "preliminary",
+      "area": "investigacion",
+      "purpose": "Diseño, evaluación y validación de investigaciones y proyectos.",
+      "source": "Declaración del titular 2026-12-17"
+    },
+    {
+      "id": "pre-writing",
+      "name": "Cómo ser escritor",
+      "state": "preliminary",
+      "area": "humanidades",
+      "purpose": "Escritura, creatividad, edición y publicación.",
+      "source": "Declaración del titular 2026-12-17"
+    },
+    {
+      "id": "pre-chile-curriculum",
+      "name": "Nuevo conocimiento para el currículo de Chile",
+      "state": "preliminary",
+      "area": "educacion",
+      "purpose": "Analizar brechas curriculares y escenarios futuros, sin sustituir el currículo oficial.",
+      "source": "Declaración del titular 2026-12-17"
+    },
+    {
+      "id": "pre-quantum",
+      "name": "Computación cuántica",
+      "state": "preliminary",
+      "area": "ciencia",
+      "purpose": "Explorar fundamentos, tecnologías y aplicaciones emergentes.",
+      "source": "Declaración del titular 2026-12-17"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K-001",
+      "topic": "Trazabilidad de datos",
+      "state": "current",
+      "claim": "El repositorio AI Dataset Foundry declara un pipeline de normalización, deduplicación y conservación de procedencia.",
+      "source": "https://github.com/vladimiracunadev-create/ai-dataset-foundry",
+      "observed_on": "2026-12-17",
+      "evidence": "readme",
+      "review": "documentary",
+      "capabilities": [
+        "data",
+        "ai"
+      ],
+      "limitations": "No demuestra automáticamente veracidad ni calidad científica."
+    },
+    {
+      "id": "K-002",
+      "topic": "Representación de conocimiento",
+      "state": "current",
+      "claim": "Learning Path Datasets declara tipos de conocimiento y un estándar de procedencia y revisión.",
+      "source": "https://github.com/vladimiracunadev-create/learning-path-datasets/blob/main/docs/KNOWLEDGE_STANDARD.md",
+      "observed_on": "2026-12-17",
+      "evidence": "document",
+      "review": "documentary",
+      "capabilities": [
+        "ai",
+        "education"
+      ],
+      "limitations": "No equivale a revisión humana de los registros."
+    },
+    {
+      "id": "K-003",
+      "topic": "Evolución científica",
+      "state": "accumulated",
+      "claim": "Nobel Knowledge Program documenta un catálogo histórico de premios y conexiones entre disciplinas.",
+      "source": "https://github.com/vladimiracunadev-create/nobel-knowledge-program",
+      "observed_on": "2026-12-17",
+      "evidence": "readme",
+      "review": "documentary",
+      "capabilities": [
+        "research"
+      ],
+      "limitations": "El catálogo no es el conocimiento científico completo ni cobertura pedagógica total."
+    },
+    {
+      "id": "K-004",
+      "topic": "IA en instituciones chilenas",
+      "state": "emerging",
+      "claim": "Hipótesis de investigación: pequeñas automatizaciones evaluadas podrían aliviar costos de tareas repetitivas.",
+      "source": "",
+      "observed_on": "2026-12-17",
+      "evidence": "hypothesis",
+      "review": "pending",
+      "capabilities": [
+        "ai",
+        "business"
+      ],
+      "limitations": "Requiere comparación antes/después, permiso, datos y revisión."
+    },
+    {
+      "id": "K-005",
+      "topic": "Computación cuántica",
+      "state": "required",
+      "claim": "Escenario de preparación: explorar competencias cuánticas útiles en futuras demandas tecnológicas.",
+      "source": "",
+      "observed_on": "2026-12-17",
+      "evidence": "scenario",
+      "review": "pending",
+      "capabilities": [
+        "research"
+      ],
+      "limitations": "No representa pronóstico laboral ni demanda comprobada."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "DEMO-01",
+      "title": "Ejemplo ficticio: analista de datos",
+      "kind": "job",
+      "status": "identified",
+      "score": 100,
+      "eligible_for_review": false,
+      "reasons": [
+        "fuente sin verificar",
+        "plazo no registrado"
+      ],
+      "matched": [
+        {
+          "id": "data",
+          "name": "Datos, analítica e interoperabilidad",
+          "tags": [
+            "datos",
+            "python",
+            "sql"
+          ],
+          "repositories": [
+            "applied-data-analysis-and-assessment-lab",
+            "python-data-science-program",
+            "universal-api-orchestrator"
+          ],
+          "offer": "Control de calidad de datos, indicadores, integraciones y tableros"
+        },
+        {
+          "id": "ai",
+          "name": "IA y automatización responsable",
+          "tags": [
+            "datos"
+          ],
+          "repositories": [
+            "artificial-intelligence-evolution-program",
+            "operational-ai-agents",
+            "operational-ai-bots",
+            "ai-dataset-foundry",
+            "learning-path-datasets"
+          ],
+          "offer": "Prototipos acotados de IA, evaluación y automatización con supervisión"
+        },
+        {
+          "id": "research",
+          "name": "Investigación aplicada y documentación",
+          "tags": [
+            "datos"
+          ],
+          "repositories": [
+            "ai-augmented-learning-and-research-program",
+            "universal-web-research",
+            "nobel-knowledge-program",
+            "cliodynamics-and-social-systems-program"
+          ],
+          "offer": "Revisión documental, análisis exploratorio e informes trazables"
+        },
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "tags": [
+            "sql"
+          ],
+          "repositories": [
+            "modern-software-engineering-program",
+            "database-systems-labs",
+            "problem-driven-systems-lab"
+          ],
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas"
+        }
+      ],
+      "gaps": [],
+      "profile_gaps": [],
+      "requirements": "Revisar bases",
+      "deadline": "",
+      "next_action": "Confirmar publicación auténtica",
+      "source_url": "https://example.org/"
+    },
+    {
+      "id": "DEMO-02",
+      "title": "Ejemplo ficticio: diagnóstico de procesos",
+      "kind": "service",
+      "status": "identified",
+      "score": 73,
+      "eligible_for_review": false,
+      "reasons": [
+        "fuente sin verificar"
+      ],
+      "matched": [
+        {
+          "id": "business",
+          "name": "Gestión, empresa y procesos",
+          "tags": [
+            "automatizacion",
+            "empresa",
+            "procesos"
+          ],
+          "repositories": [
+            "modern-business-creation-program",
+            "empresa-operativa-chile",
+            "executive-leadership-founder-program",
+            "finance-and-banking-evolution-program"
+          ],
+          "offer": "Levantamiento de procesos, diseño de soluciones y evaluación de viabilidad"
+        },
+        {
+          "id": "ai",
+          "name": "IA y automatización responsable",
+          "tags": [
+            "automatizacion"
+          ],
+          "repositories": [
+            "artificial-intelligence-evolution-program",
+            "operational-ai-agents",
+            "operational-ai-bots",
+            "ai-dataset-foundry",
+            "learning-path-datasets"
+          ],
+          "offer": "Prototipos acotados de IA, evaluación y automatización con supervisión"
+        },
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "tags": [
+            "automatizacion"
+          ],
+          "repositories": [
+            "modern-software-engineering-program",
+            "database-systems-labs",
+            "problem-driven-systems-lab"
+          ],
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas"
+        }
+      ],
+      "gaps": [],
+      "profile_gaps": [
+        "empresa",
+        "procesos"
+      ],
+      "requirements": "Determinar alcance",
+      "deadline": "",
+      "next_action": "Validar necesidad con contraparte",
+      "source_url": "https://example.org/"
+    }
+  ],
+  "needs": [
+    {
+      "id": "N-01",
+      "sector": "Estado y municipios",
+      "need": "Mejorar procesos documentales y calidad de datos",
+      "tags": [
+        "datos",
+        "automatizacion",
+        "procesos",
+        "software"
+      ],
+      "state": "hypothesis",
+      "validation": "Entrevista autorizada, proceso medido, bases oficiales si existen",
+      "capabilities": [
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas",
+          "tags": [
+            "automatizacion",
+            "software"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Datos, analítica e interoperabilidad",
+          "offer": "Control de calidad de datos, indicadores, integraciones y tableros",
+          "tags": [
+            "datos"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "IA y automatización responsable",
+          "offer": "Prototipos acotados de IA, evaluación y automatización con supervisión",
+          "tags": [
+            "automatizacion",
+            "datos"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Investigación aplicada y documentación",
+          "offer": "Revisión documental, análisis exploratorio e informes trazables",
+          "tags": [
+            "datos"
+          ]
+        },
+        {
+          "id": "business",
+          "name": "Gestión, empresa y procesos",
+          "offer": "Levantamiento de procesos, diseño de soluciones y evaluación de viabilidad",
+          "tags": [
+            "automatizacion",
+            "procesos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N-02",
+      "sector": "Educación y SLEP",
+      "need": "Reducir carga administrativa y mejorar trazabilidad educativa",
+      "tags": [
+        "educacion",
+        "datos",
+        "automatizacion",
+        "evaluacion"
+      ],
+      "state": "hypothesis",
+      "validation": "Revisar normativa, privacidad y requerimientos de institución; no utilizar datos reales de menores sin autorización",
+      "capabilities": [
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas",
+          "tags": [
+            "automatizacion"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Datos, analítica e interoperabilidad",
+          "offer": "Control de calidad de datos, indicadores, integraciones y tableros",
+          "tags": [
+            "datos"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "IA y automatización responsable",
+          "offer": "Prototipos acotados de IA, evaluación y automatización con supervisión",
+          "tags": [
+            "automatizacion",
+            "datos"
+          ]
+        },
+        {
+          "id": "education",
+          "name": "Formación y tecnología educativa",
+          "offer": "Diseño de recursos formativos, capacitación y apoyo técnico a evaluación",
+          "tags": [
+            "educacion",
+            "evaluacion"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Investigación aplicada y documentación",
+          "offer": "Revisión documental, análisis exploratorio e informes trazables",
+          "tags": [
+            "datos"
+          ]
+        },
+        {
+          "id": "business",
+          "name": "Gestión, empresa y procesos",
+          "offer": "Levantamiento de procesos, diseño de soluciones y evaluación de viabilidad",
+          "tags": [
+            "automatizacion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N-03",
+      "sector": "Pymes y organizaciones",
+      "need": "Digitalizar flujos de trabajo y controles operacionales",
+      "tags": [
+        "empresa",
+        "procesos",
+        "software",
+        "gestion"
+      ],
+      "state": "hypothesis",
+      "validation": "Conversación con contraparte, diagnóstico y presupuesto",
+      "capabilities": [
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas",
+          "tags": [
+            "software"
+          ]
+        },
+        {
+          "id": "business",
+          "name": "Gestión, empresa y procesos",
+          "offer": "Levantamiento de procesos, diseño de soluciones y evaluación de viabilidad",
+          "tags": [
+            "empresa",
+            "gestion",
+            "procesos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N-04",
+      "sector": "Servicios y tecnología",
+      "need": "Fortalecer continuidad, seguridad y observabilidad de sistemas",
+      "tags": [
+        "seguridad",
+        "cloud",
+        "continuidad",
+        "arquitectura"
+      ],
+      "state": "hypothesis",
+      "validation": "Alcance firmado y pruebas autorizadas",
+      "capabilities": [
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas",
+          "tags": [
+            "arquitectura"
+          ]
+        },
+        {
+          "id": "security",
+          "name": "Seguridad y continuidad operativa",
+          "offer": "Diagnóstico no invasivo y recomendaciones de hardening con autorización",
+          "tags": [
+            "cloud",
+            "continuidad",
+            "seguridad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N-05",
+      "sector": "Investigación y formación",
+      "need": "Preparar contenidos y estudios con procedencia verificable",
+      "tags": [
+        "investigacion",
+        "metodologia",
+        "fuentes",
+        "capacitacion"
+      ],
+      "state": "hypothesis",
+      "validation": "Pregunta y beneficiario definidos; revisión independiente y fuentes",
+      "capabilities": [
+        {
+          "id": "education",
+          "name": "Formación y tecnología educativa",
+          "offer": "Diseño de recursos formativos, capacitación y apoyo técnico a evaluación",
+          "tags": [
+            "capacitacion"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Investigación aplicada y documentación",
+          "offer": "Revisión documental, análisis exploratorio e informes trazables",
+          "tags": [
+            "fuentes",
+            "investigacion",
+            "metodologia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N-06",
+      "sector": "Transporte y servicios públicos",
+      "need": "Integrar datos e indicadores de operación para decisiones informadas",
+      "tags": [
+        "datos",
+        "sql",
+        "excel",
+        "interoperabilidad"
+      ],
+      "state": "hypothesis",
+      "validation": "Confirmar disponibilidad legal de datos, propósito, calidad y necesidad de la contraparte",
+      "capabilities": [
+        {
+          "id": "software",
+          "name": "Arquitectura y desarrollo de sistemas",
+          "offer": "Diagnóstico, diseño y modernización incremental de sistemas",
+          "tags": [
+            "sql"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Datos, analítica e interoperabilidad",
+          "offer": "Control de calidad de datos, indicadores, integraciones y tableros",
+          "tags": [
+            "datos",
+            "excel",
+            "interoperabilidad",
+            "sql"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "IA y automatización responsable",
+          "offer": "Prototipos acotados de IA, evaluación y automatización con supervisión",
+          "tags": [
+            "datos"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Investigación aplicada y documentación",
+          "offer": "Revisión documental, análisis exploratorio e informes trazables",
+          "tags": [
+            "datos"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "empleos-publicos",
+      "name": "Empleos Públicos",
+      "url": "https://www.empleospublicos.cl/",
+      "type": "laboral",
+      "state": "candidate",
+      "use": "Cargos y bases; revisar fechas, requisitos y documentos"
+    },
+    {
+      "id": "bne",
+      "name": "Bolsa Nacional de Empleo",
+      "url": "https://www.bne.cl/",
+      "type": "laboral",
+      "state": "candidate",
+      "use": "Empleos y perfiles"
+    },
+    {
+      "id": "mercado-publico",
+      "name": "Mercado Público",
+      "url": "https://www.mercadopublico.cl/",
+      "type": "compra_publica",
+      "state": "candidate",
+      "use": "Bases, plazos, requisitos del proveedor"
+    },
+    {
+      "id": "chilecompra",
+      "name": "ChileCompra",
+      "url": "https://www.chilecompra.cl/",
+      "type": "compra_publica",
+      "state": "candidate",
+      "use": "Orientación y normativa oficial"
+    },
+    {
+      "id": "corfo",
+      "name": "Corfo",
+      "url": "https://www.corfo.cl/",
+      "type": "financiamiento",
+      "state": "candidate",
+      "use": "Convocatorias, innovación y emprendimiento"
+    },
+    {
+      "id": "sercotec",
+      "name": "Sercotec",
+      "url": "https://www.sercotec.cl/",
+      "type": "financiamiento",
+      "state": "candidate",
+      "use": "Apoyos y convocatorias de empresas"
+    },
+    {
+      "id": "datos-gob",
+      "name": "Datos abiertos Chile",
+      "url": "https://datos.gob.cl/",
+      "type": "necesidades",
+      "state": "candidate",
+      "use": "Datos y necesidades públicas"
+    },
+    {
+      "id": "bcn",
+      "name": "Biblioteca del Congreso Nacional",
+      "url": "https://www.bcn.cl/",
+      "type": "legislacion",
+      "state": "candidate",
+      "use": "Contrastar normativa y contexto legislativo"
+    },
+    {
+      "id": "mineduc",
+      "name": "Ministerio de Educación",
+      "url": "https://www.mineduc.cl/",
+      "type": "educacion",
+      "state": "candidate",
+      "use": "Currículo y política educativa"
+    },
+    {
+      "id": "chilevalora",
+      "name": "ChileValora",
+      "url": "https://chilevalora.cl/",
+      "type": "competencias",
+      "state": "candidate",
+      "use": "Perfiles y certificaciones; contrastar condiciones vigentes"
+    },
+    {
+      "id": "sence",
+      "name": "SENCE",
+      "url": "https://sence.gob.cl/",
+      "type": "competencias",
+      "state": "candidate",
+      "use": "Formación, trabajo y capacitación"
+    },
+    {
+      "id": "ine",
+      "name": "INE Chile",
+      "url": "https://www.ine.gob.cl/",
+      "type": "estadistica",
+      "state": "candidate",
+      "use": "Estadísticas y estudios sectoriales"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "software",
+      "name": "Arquitectura y desarrollo de sistemas",
+      "tags": [
+        "software",
+        "php",
+        "sql",
+        "arquitectura",
+        "automatizacion"
+      ],
+      "repositories": [
+        "modern-software-engineering-program",
+        "database-systems-labs",
+        "problem-driven-systems-lab"
+      ],
+      "offer": "Diagnóstico, diseño y modernización incremental de sistemas"
+    },
+    {
+      "id": "data",
+      "name": "Datos, analítica e interoperabilidad",
+      "tags": [
+        "datos",
+        "excel",
+        "python",
+        "sql",
+        "interoperabilidad"
+      ],
+      "repositories": [
+        "applied-data-analysis-and-assessment-lab",
+        "python-data-science-program",
+        "universal-api-orchestrator"
+      ],
+      "offer": "Control de calidad de datos, indicadores, integraciones y tableros"
+    },
+    {
+      "id": "ai",
+      "name": "IA y automatización responsable",
+      "tags": [
+        "ia",
+        "automatizacion",
+        "rag",
+        "agentes",
+        "datos"
+      ],
+      "repositories": [
+        "artificial-intelligence-evolution-program",
+        "operational-ai-agents",
+        "operational-ai-bots",
+        "ai-dataset-foundry",
+        "learning-path-datasets"
+      ],
+      "offer": "Prototipos acotados de IA, evaluación y automatización con supervisión"
+    },
+    {
+      "id": "education",
+      "name": "Formación y tecnología educativa",
+      "tags": [
+        "educacion",
+        "capacitacion",
+        "curriculo",
+        "evaluacion",
+        "docencia"
+      ],
+      "repositories": [
+        "lifelong-learning-ecosystem",
+        "chilean-school-learning-path",
+        "education-pedagogy-learning-sciences-program",
+        "psychometrics-and-assessment-program"
+      ],
+      "offer": "Diseño de recursos formativos, capacitación y apoyo técnico a evaluación"
+    },
+    {
+      "id": "security",
+      "name": "Seguridad y continuidad operativa",
+      "tags": [
+        "seguridad",
+        "ciberseguridad",
+        "riesgo",
+        "cloud",
+        "continuidad"
+      ],
+      "repositories": [
+        "modern-cybersecurity-program",
+        "rootcause-windows-inspector",
+        "rootcause-linux-inspector",
+        "multi-cloud-engineering-program"
+      ],
+      "offer": "Diagnóstico no invasivo y recomendaciones de hardening con autorización"
+    },
+    {
+      "id": "research",
+      "name": "Investigación aplicada y documentación",
+      "tags": [
+        "investigacion",
+        "metodologia",
+        "fuentes",
+        "datos",
+        "escritura"
+      ],
+      "repositories": [
+        "ai-augmented-learning-and-research-program",
+        "universal-web-research",
+        "nobel-knowledge-program",
+        "cliodynamics-and-social-systems-program"
+      ],
+      "offer": "Revisión documental, análisis exploratorio e informes trazables"
+    },
+    {
+      "id": "business",
+      "name": "Gestión, empresa y procesos",
+      "tags": [
+        "empresa",
+        "procesos",
+        "gestion",
+        "finanzas",
+        "automatizacion"
+      ],
+      "repositories": [
+        "modern-business-creation-program",
+        "empresa-operativa-chile",
+        "executive-leadership-founder-program",
+        "finance-and-banking-evolution-program"
+      ],
+      "offer": "Levantamiento de procesos, diseño de soluciones y evaluación de viabilidad"
+    }
+  ],
+  "inventory": {
+    "owner": "vladimiracunadev-create",
+    "observed_on": "2026-12-17",
+    "scope": "repositorios públicos no forks accesibles mediante GitHub",
+    "repositories": [
+      {
+        "id": "modern-cybersecurity-program",
+        "repo": "vladimiracunadev-create/modern-cybersecurity-program",
+        "url": "https://github.com/vladimiracunadev-create/modern-cybersecurity-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "operational-ai-agents",
+        "repo": "vladimiracunadev-create/operational-ai-agents",
+        "url": "https://github.com/vladimiracunadev-create/operational-ai-agents",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "modern-business-creation-program",
+        "repo": "vladimiracunadev-create/modern-business-creation-program",
+        "url": "https://github.com/vladimiracunadev-create/modern-business-creation-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "pdf-reader-windows-android",
+        "repo": "vladimiracunadev-create/pdf-reader-windows-android",
+        "url": "https://github.com/vladimiracunadev-create/pdf-reader-windows-android",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-macos-inspector",
+        "repo": "vladimiracunadev-create/rootcause-macos-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-macos-inspector",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "claude-skills-toolkit",
+        "repo": "vladimiracunadev-create/claude-skills-toolkit",
+        "url": "https://github.com/vladimiracunadev-create/claude-skills-toolkit",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "polyglot-programming-labs",
+        "repo": "vladimiracunadev-create/polyglot-programming-labs",
+        "url": "https://github.com/vladimiracunadev-create/polyglot-programming-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "education-pedagogy-learning-sciences-program",
+        "repo": "vladimiracunadev-create/education-pedagogy-learning-sciences-program",
+        "url": "https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "empresa-operativa-chile",
+        "repo": "vladimiracunadev-create/empresa-operativa-chile",
+        "url": "https://github.com/vladimiracunadev-create/empresa-operativa-chile",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "agentic-plugins-toolkit",
+        "repo": "vladimiracunadev-create/agentic-plugins-toolkit",
+        "url": "https://github.com/vladimiracunadev-create/agentic-plugins-toolkit",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "database-systems-labs",
+        "repo": "vladimiracunadev-create/database-systems-labs",
+        "url": "https://github.com/vladimiracunadev-create/database-systems-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "guitarra-adventure",
+        "repo": "vladimiracunadev-create/guitarra-adventure",
+        "url": "https://github.com/vladimiracunadev-create/guitarra-adventure",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "chofyai-studio",
+        "repo": "vladimiracunadev-create/chofyai-studio",
+        "url": "https://github.com/vladimiracunadev-create/chofyai-studio",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "computational-mathematics-program",
+        "repo": "vladimiracunadev-create/computational-mathematics-program",
+        "url": "https://github.com/vladimiracunadev-create/computational-mathematics-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "blockchain-learning-path",
+        "repo": "vladimiracunadev-create/blockchain-learning-path",
+        "url": "https://github.com/vladimiracunadev-create/blockchain-learning-path",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "social-bot-scheduler",
+        "repo": "vladimiracunadev-create/social-bot-scheduler",
+        "url": "https://github.com/vladimiracunadev-create/social-bot-scheduler",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "mcp-ollama-local",
+        "repo": "vladimiracunadev-create/mcp-ollama-local",
+        "url": "https://github.com/vladimiracunadev-create/mcp-ollama-local",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "automa-pc",
+        "repo": "vladimiracunadev-create/automa-pc",
+        "url": "https://github.com/vladimiracunadev-create/automa-pc",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "modern-software-engineering-program",
+        "repo": "vladimiracunadev-create/modern-software-engineering-program",
+        "url": "https://github.com/vladimiracunadev-create/modern-software-engineering-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "ai-dataset-foundry",
+        "repo": "vladimiracunadev-create/ai-dataset-foundry",
+        "url": "https://github.com/vladimiracunadev-create/ai-dataset-foundry",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "docker-labs",
+        "repo": "vladimiracunadev-create/docker-labs",
+        "url": "https://github.com/vladimiracunadev-create/docker-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "modern-gamedev-program",
+        "repo": "vladimiracunadev-create/modern-gamedev-program",
+        "url": "https://github.com/vladimiracunadev-create/modern-gamedev-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-linux-inspector",
+        "repo": "vladimiracunadev-create/rootcause-linux-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-linux-inspector",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "decentraland-social-arcade",
+        "repo": "vladimiracunadev-create/decentraland-social-arcade",
+        "url": "https://github.com/vladimiracunadev-create/decentraland-social-arcade",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "machine-operator-program",
+        "repo": "vladimiracunadev-create/machine-operator-program",
+        "url": "https://github.com/vladimiracunadev-create/machine-operator-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "psychometrics-and-assessment-program",
+        "repo": "vladimiracunadev-create/psychometrics-and-assessment-program",
+        "url": "https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "aws-desktop-studio",
+        "repo": "vladimiracunadev-create/aws-desktop-studio",
+        "url": "https://github.com/vladimiracunadev-create/aws-desktop-studio",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "vladimiracunadev-create.github.io",
+        "repo": "vladimiracunadev-create/vladimiracunadev-create.github.io",
+        "url": "https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "ai-augmented-learning-and-research-program",
+        "repo": "vladimiracunadev-create/ai-augmented-learning-and-research-program",
+        "url": "https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "chilean-school-learning-path",
+        "repo": "vladimiracunadev-create/chilean-school-learning-path",
+        "url": "https://github.com/vladimiracunadev-create/chilean-school-learning-path",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "operational-ai-bots",
+        "repo": "vladimiracunadev-create/operational-ai-bots",
+        "url": "https://github.com/vladimiracunadev-create/operational-ai-bots",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "commerce-operating-system",
+        "repo": "vladimiracunadev-create/commerce-operating-system",
+        "url": "https://github.com/vladimiracunadev-create/commerce-operating-system",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "nobel-knowledge-program",
+        "repo": "vladimiracunadev-create/nobel-knowledge-program",
+        "url": "https://github.com/vladimiracunadev-create/nobel-knowledge-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "universal-code-scanner",
+        "repo": "vladimiracunadev-create/universal-code-scanner",
+        "url": "https://github.com/vladimiracunadev-create/universal-code-scanner",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-blockchain-security",
+        "repo": "vladimiracunadev-create/rootcause-blockchain-security",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-blockchain-security",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-mobile-inspector",
+        "repo": "vladimiracunadev-create/rootcause-mobile-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-mobile-inspector",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "problem-driven-systems-lab",
+        "repo": "vladimiracunadev-create/problem-driven-systems-lab",
+        "url": "https://github.com/vladimiracunadev-create/problem-driven-systems-lab",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "cliodynamics-and-social-systems-program",
+        "repo": "vladimiracunadev-create/cliodynamics-and-social-systems-program",
+        "url": "https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "human-genome-labs",
+        "repo": "vladimiracunadev-create/human-genome-labs",
+        "url": "https://github.com/vladimiracunadev-create/human-genome-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "qemu-kvm-labs",
+        "repo": "vladimiracunadev-create/qemu-kvm-labs",
+        "url": "https://github.com/vladimiracunadev-create/qemu-kvm-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "professional-recruitment-learning-path",
+        "repo": "vladimiracunadev-create/professional-recruitment-learning-path",
+        "url": "https://github.com/vladimiracunadev-create/professional-recruitment-learning-path",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "panuelo-al-viento-cueca-app",
+        "repo": "vladimiracunadev-create/panuelo-al-viento-cueca-app",
+        "url": "https://github.com/vladimiracunadev-create/panuelo-al-viento-cueca-app",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "applied-data-analysis-and-assessment-lab",
+        "repo": "vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
+        "url": "https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-chromeos-inspector",
+        "repo": "vladimiracunadev-create/rootcause-chromeos-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "executive-leadership-founder-program",
+        "repo": "vladimiracunadev-create/executive-leadership-founder-program",
+        "url": "https://github.com/vladimiracunadev-create/executive-leadership-founder-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "marketing-sales-growth-evolution-program",
+        "repo": "vladimiracunadev-create/marketing-sales-growth-evolution-program",
+        "url": "https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rhino-suite",
+        "repo": "vladimiracunadev-create/rhino-suite",
+        "url": "https://github.com/vladimiracunadev-create/rhino-suite",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "sandbox-labs",
+        "repo": "vladimiracunadev-create/sandbox-labs",
+        "url": "https://github.com/vladimiracunadev-create/sandbox-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "universal-payments-engineering-lab",
+        "repo": "vladimiracunadev-create/universal-payments-engineering-lab",
+        "url": "https://github.com/vladimiracunadev-create/universal-payments-engineering-lab",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "universal-web-research",
+        "repo": "vladimiracunadev-create/universal-web-research",
+        "url": "https://github.com/vladimiracunadev-create/universal-web-research",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "langgraph-realworld",
+        "repo": "vladimiracunadev-create/langgraph-realworld",
+        "url": "https://github.com/vladimiracunadev-create/langgraph-realworld",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "violin-adventure",
+        "repo": "vladimiracunadev-create/violin-adventure",
+        "url": "https://github.com/vladimiracunadev-create/violin-adventure",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "lifelong-learning-ecosystem",
+        "repo": "vladimiracunadev-create/lifelong-learning-ecosystem",
+        "url": "https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "chromeos-file-explorer",
+        "repo": "vladimiracunadev-create/chromeos-file-explorer",
+        "url": "https://github.com/vladimiracunadev-create/chromeos-file-explorer",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-server",
+        "repo": "vladimiracunadev-create/rootcause-server",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-server",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "neural-network-training-labs",
+        "repo": "vladimiracunadev-create/neural-network-training-labs",
+        "url": "https://github.com/vladimiracunadev-create/neural-network-training-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "wsl-labs",
+        "repo": "vladimiracunadev-create/wsl-labs",
+        "url": "https://github.com/vladimiracunadev-create/wsl-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "video-transcript-studio",
+        "repo": "vladimiracunadev-create/video-transcript-studio",
+        "url": "https://github.com/vladimiracunadev-create/video-transcript-studio",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-bitcoin-defense",
+        "repo": "vladimiracunadev-create/rootcause-bitcoin-defense",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "artificial-intelligence-evolution-program",
+        "repo": "vladimiracunadev-create/artificial-intelligence-evolution-program",
+        "url": "https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "finance-and-banking-evolution-program",
+        "repo": "vladimiracunadev-create/finance-and-banking-evolution-program",
+        "url": "https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "multi-cloud-engineering-program",
+        "repo": "vladimiracunadev-create/multi-cloud-engineering-program",
+        "url": "https://github.com/vladimiracunadev-create/multi-cloud-engineering-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+        "repo": "vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+        "url": "https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "gabysql",
+        "repo": "vladimiracunadev-create/gabysql",
+        "url": "https://github.com/vladimiracunadev-create/gabysql",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-web-inspector",
+        "repo": "vladimiracunadev-create/rootcause-web-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-web-inspector",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "vladimiracunadev-create",
+        "repo": "vladimiracunadev-create/vladimiracunadev-create",
+        "url": "https://github.com/vladimiracunadev-create/vladimiracunadev-create",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "learning-path-datasets",
+        "repo": "vladimiracunadev-create/learning-path-datasets",
+        "url": "https://github.com/vladimiracunadev-create/learning-path-datasets",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "unikernel-labs",
+        "repo": "vladimiracunadev-create/unikernel-labs",
+        "url": "https://github.com/vladimiracunadev-create/unikernel-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-windows-inspector",
+        "repo": "vladimiracunadev-create/rootcause-windows-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-windows-inspector",
+        "default_branch": "master",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "framework-ecosystems-labs",
+        "repo": "vladimiracunadev-create/framework-ecosystems-labs",
+        "url": "https://github.com/vladimiracunadev-create/framework-ecosystems-labs",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "universal-api-orchestrator",
+        "repo": "vladimiracunadev-create/universal-api-orchestrator",
+        "url": "https://github.com/vladimiracunadev-create/universal-api-orchestrator",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "python-data-science-program",
+        "repo": "vladimiracunadev-create/python-data-science-program",
+        "url": "https://github.com/vladimiracunadev-create/python-data-science-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "proyectos-aws",
+        "repo": "vladimiracunadev-create/proyectos-aws",
+        "url": "https://github.com/vladimiracunadev-create/proyectos-aws",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "rootcause-qr-inspector",
+        "repo": "vladimiracunadev-create/rootcause-qr-inspector",
+        "url": "https://github.com/vladimiracunadev-create/rootcause-qr-inspector",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "architecture-built-environment-learning-program",
+        "repo": "vladimiracunadev-create/architecture-built-environment-learning-program",
+        "url": "https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "codex-skills-toolkit",
+        "repo": "vladimiracunadev-create/codex-skills-toolkit",
+        "url": "https://github.com/vladimiracunadev-create/codex-skills-toolkit",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "devtools-learning-suite",
+        "repo": "vladimiracunadev-create/devtools-learning-suite",
+        "url": "https://github.com/vladimiracunadev-create/devtools-learning-suite",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      },
+      {
+        "id": "spherex-releases",
+        "repo": "vladimiracunadev-create/spherex-releases",
+        "url": "https://github.com/vladimiracunadev-create/spherex-releases",
+        "default_branch": "main",
+        "archived": false,
+        "visibility": "public"
+      }
+    ]
+  },
+  "notice": "Coincidencia orientativa; verificar requisitos, plazos, evidencia profesional y autorización."
+}

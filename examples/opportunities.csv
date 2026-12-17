@@ -1,0 +1,3 @@
+id,title,kind,organization,source_url,observed_on,deadline,verification,status,tags,requirements,blocking_requirements,next_action
+DEMO-01,Ejemplo ficticio: analista de datos,job,Entidad ficticia,https://example.org/,2026-12-17,,unverified,identified,datos;sql;python,Revisar bases,,Confirmar publicación auténtica
+DEMO-02,Ejemplo ficticio: diagnóstico de procesos,service,Pyme ficticia,https://example.org/,2026-12-17,,unverified,identified,procesos;automatizacion;empresa,Determinar alcance,,Validar necesidad con contraparte

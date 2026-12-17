@@ -1,0 +1,8 @@
+[
+ {"id":"N-01","sector":"Estado y municipios","need":"Mejorar procesos documentales y calidad de datos","tags":["datos","automatizacion","procesos","software"],"state":"hypothesis","validation":"Entrevista autorizada, proceso medido, bases oficiales si existen"},
+ {"id":"N-02","sector":"Educación y SLEP","need":"Reducir carga administrativa y mejorar trazabilidad educativa","tags":["educacion","datos","automatizacion","evaluacion"],"state":"hypothesis","validation":"Revisar normativa, privacidad y requerimientos de institución; no utilizar datos reales de menores sin autorización"},
+ {"id":"N-03","sector":"Pymes y organizaciones","need":"Digitalizar flujos de trabajo y controles operacionales","tags":["empresa","procesos","software","gestion"],"state":"hypothesis","validation":"Conversación con contraparte, diagnóstico y presupuesto"},
+ {"id":"N-04","sector":"Servicios y tecnología","need":"Fortalecer continuidad, seguridad y observabilidad de sistemas","tags":["seguridad","cloud","continuidad","arquitectura"],"state":"hypothesis","validation":"Alcance firmado y pruebas autorizadas"},
+ {"id":"N-05","sector":"Investigación y formación","need":"Preparar contenidos y estudios con procedencia verificable","tags":["investigacion","metodologia","fuentes","capacitacion"],"state":"hypothesis","validation":"Pregunta y beneficiario definidos; revisión independiente y fuentes"},
+ {"id":"N-06","sector":"Transporte y servicios públicos","need":"Integrar datos e indicadores de operación para decisiones informadas","tags":["datos","sql","excel","interoperabilidad"],"state":"hypothesis","validation":"Confirmar disponibilidad legal de datos, propósito, calidad y necesidad de la contraparte"}
+]

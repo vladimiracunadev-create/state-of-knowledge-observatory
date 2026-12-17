@@ -1,0 +1,631 @@
+{
+  "owner": "vladimiracunadev-create",
+  "observed_on": "2026-12-17",
+  "scope": "repositorios públicos no forks accesibles mediante GitHub",
+  "repositories": [
+    {
+      "id": "modern-cybersecurity-program",
+      "repo": "vladimiracunadev-create/modern-cybersecurity-program",
+      "url": "https://github.com/vladimiracunadev-create/modern-cybersecurity-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "operational-ai-agents",
+      "repo": "vladimiracunadev-create/operational-ai-agents",
+      "url": "https://github.com/vladimiracunadev-create/operational-ai-agents",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "modern-business-creation-program",
+      "repo": "vladimiracunadev-create/modern-business-creation-program",
+      "url": "https://github.com/vladimiracunadev-create/modern-business-creation-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "pdf-reader-windows-android",
+      "repo": "vladimiracunadev-create/pdf-reader-windows-android",
+      "url": "https://github.com/vladimiracunadev-create/pdf-reader-windows-android",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-macos-inspector",
+      "repo": "vladimiracunadev-create/rootcause-macos-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-macos-inspector",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "claude-skills-toolkit",
+      "repo": "vladimiracunadev-create/claude-skills-toolkit",
+      "url": "https://github.com/vladimiracunadev-create/claude-skills-toolkit",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "polyglot-programming-labs",
+      "repo": "vladimiracunadev-create/polyglot-programming-labs",
+      "url": "https://github.com/vladimiracunadev-create/polyglot-programming-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "education-pedagogy-learning-sciences-program",
+      "repo": "vladimiracunadev-create/education-pedagogy-learning-sciences-program",
+      "url": "https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "empresa-operativa-chile",
+      "repo": "vladimiracunadev-create/empresa-operativa-chile",
+      "url": "https://github.com/vladimiracunadev-create/empresa-operativa-chile",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "agentic-plugins-toolkit",
+      "repo": "vladimiracunadev-create/agentic-plugins-toolkit",
+      "url": "https://github.com/vladimiracunadev-create/agentic-plugins-toolkit",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "database-systems-labs",
+      "repo": "vladimiracunadev-create/database-systems-labs",
+      "url": "https://github.com/vladimiracunadev-create/database-systems-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "guitarra-adventure",
+      "repo": "vladimiracunadev-create/guitarra-adventure",
+      "url": "https://github.com/vladimiracunadev-create/guitarra-adventure",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "chofyai-studio",
+      "repo": "vladimiracunadev-create/chofyai-studio",
+      "url": "https://github.com/vladimiracunadev-create/chofyai-studio",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "computational-mathematics-program",
+      "repo": "vladimiracunadev-create/computational-mathematics-program",
+      "url": "https://github.com/vladimiracunadev-create/computational-mathematics-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "blockchain-learning-path",
+      "repo": "vladimiracunadev-create/blockchain-learning-path",
+      "url": "https://github.com/vladimiracunadev-create/blockchain-learning-path",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "social-bot-scheduler",
+      "repo": "vladimiracunadev-create/social-bot-scheduler",
+      "url": "https://github.com/vladimiracunadev-create/social-bot-scheduler",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "mcp-ollama-local",
+      "repo": "vladimiracunadev-create/mcp-ollama-local",
+      "url": "https://github.com/vladimiracunadev-create/mcp-ollama-local",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "automa-pc",
+      "repo": "vladimiracunadev-create/automa-pc",
+      "url": "https://github.com/vladimiracunadev-create/automa-pc",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "modern-software-engineering-program",
+      "repo": "vladimiracunadev-create/modern-software-engineering-program",
+      "url": "https://github.com/vladimiracunadev-create/modern-software-engineering-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "ai-dataset-foundry",
+      "repo": "vladimiracunadev-create/ai-dataset-foundry",
+      "url": "https://github.com/vladimiracunadev-create/ai-dataset-foundry",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "docker-labs",
+      "repo": "vladimiracunadev-create/docker-labs",
+      "url": "https://github.com/vladimiracunadev-create/docker-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "modern-gamedev-program",
+      "repo": "vladimiracunadev-create/modern-gamedev-program",
+      "url": "https://github.com/vladimiracunadev-create/modern-gamedev-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-linux-inspector",
+      "repo": "vladimiracunadev-create/rootcause-linux-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-linux-inspector",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "decentraland-social-arcade",
+      "repo": "vladimiracunadev-create/decentraland-social-arcade",
+      "url": "https://github.com/vladimiracunadev-create/decentraland-social-arcade",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "machine-operator-program",
+      "repo": "vladimiracunadev-create/machine-operator-program",
+      "url": "https://github.com/vladimiracunadev-create/machine-operator-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "psychometrics-and-assessment-program",
+      "repo": "vladimiracunadev-create/psychometrics-and-assessment-program",
+      "url": "https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "aws-desktop-studio",
+      "repo": "vladimiracunadev-create/aws-desktop-studio",
+      "url": "https://github.com/vladimiracunadev-create/aws-desktop-studio",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "vladimiracunadev-create.github.io",
+      "repo": "vladimiracunadev-create/vladimiracunadev-create.github.io",
+      "url": "https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "ai-augmented-learning-and-research-program",
+      "repo": "vladimiracunadev-create/ai-augmented-learning-and-research-program",
+      "url": "https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "chilean-school-learning-path",
+      "repo": "vladimiracunadev-create/chilean-school-learning-path",
+      "url": "https://github.com/vladimiracunadev-create/chilean-school-learning-path",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "operational-ai-bots",
+      "repo": "vladimiracunadev-create/operational-ai-bots",
+      "url": "https://github.com/vladimiracunadev-create/operational-ai-bots",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "commerce-operating-system",
+      "repo": "vladimiracunadev-create/commerce-operating-system",
+      "url": "https://github.com/vladimiracunadev-create/commerce-operating-system",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "nobel-knowledge-program",
+      "repo": "vladimiracunadev-create/nobel-knowledge-program",
+      "url": "https://github.com/vladimiracunadev-create/nobel-knowledge-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "universal-code-scanner",
+      "repo": "vladimiracunadev-create/universal-code-scanner",
+      "url": "https://github.com/vladimiracunadev-create/universal-code-scanner",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-blockchain-security",
+      "repo": "vladimiracunadev-create/rootcause-blockchain-security",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-blockchain-security",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-mobile-inspector",
+      "repo": "vladimiracunadev-create/rootcause-mobile-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-mobile-inspector",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "problem-driven-systems-lab",
+      "repo": "vladimiracunadev-create/problem-driven-systems-lab",
+      "url": "https://github.com/vladimiracunadev-create/problem-driven-systems-lab",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "cliodynamics-and-social-systems-program",
+      "repo": "vladimiracunadev-create/cliodynamics-and-social-systems-program",
+      "url": "https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "human-genome-labs",
+      "repo": "vladimiracunadev-create/human-genome-labs",
+      "url": "https://github.com/vladimiracunadev-create/human-genome-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "qemu-kvm-labs",
+      "repo": "vladimiracunadev-create/qemu-kvm-labs",
+      "url": "https://github.com/vladimiracunadev-create/qemu-kvm-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "professional-recruitment-learning-path",
+      "repo": "vladimiracunadev-create/professional-recruitment-learning-path",
+      "url": "https://github.com/vladimiracunadev-create/professional-recruitment-learning-path",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "panuelo-al-viento-cueca-app",
+      "repo": "vladimiracunadev-create/panuelo-al-viento-cueca-app",
+      "url": "https://github.com/vladimiracunadev-create/panuelo-al-viento-cueca-app",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "applied-data-analysis-and-assessment-lab",
+      "repo": "vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
+      "url": "https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-chromeos-inspector",
+      "repo": "vladimiracunadev-create/rootcause-chromeos-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "executive-leadership-founder-program",
+      "repo": "vladimiracunadev-create/executive-leadership-founder-program",
+      "url": "https://github.com/vladimiracunadev-create/executive-leadership-founder-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "marketing-sales-growth-evolution-program",
+      "repo": "vladimiracunadev-create/marketing-sales-growth-evolution-program",
+      "url": "https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rhino-suite",
+      "repo": "vladimiracunadev-create/rhino-suite",
+      "url": "https://github.com/vladimiracunadev-create/rhino-suite",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "sandbox-labs",
+      "repo": "vladimiracunadev-create/sandbox-labs",
+      "url": "https://github.com/vladimiracunadev-create/sandbox-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "universal-payments-engineering-lab",
+      "repo": "vladimiracunadev-create/universal-payments-engineering-lab",
+      "url": "https://github.com/vladimiracunadev-create/universal-payments-engineering-lab",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "universal-web-research",
+      "repo": "vladimiracunadev-create/universal-web-research",
+      "url": "https://github.com/vladimiracunadev-create/universal-web-research",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "langgraph-realworld",
+      "repo": "vladimiracunadev-create/langgraph-realworld",
+      "url": "https://github.com/vladimiracunadev-create/langgraph-realworld",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "violin-adventure",
+      "repo": "vladimiracunadev-create/violin-adventure",
+      "url": "https://github.com/vladimiracunadev-create/violin-adventure",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "lifelong-learning-ecosystem",
+      "repo": "vladimiracunadev-create/lifelong-learning-ecosystem",
+      "url": "https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "chromeos-file-explorer",
+      "repo": "vladimiracunadev-create/chromeos-file-explorer",
+      "url": "https://github.com/vladimiracunadev-create/chromeos-file-explorer",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-server",
+      "repo": "vladimiracunadev-create/rootcause-server",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-server",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "neural-network-training-labs",
+      "repo": "vladimiracunadev-create/neural-network-training-labs",
+      "url": "https://github.com/vladimiracunadev-create/neural-network-training-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "wsl-labs",
+      "repo": "vladimiracunadev-create/wsl-labs",
+      "url": "https://github.com/vladimiracunadev-create/wsl-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "video-transcript-studio",
+      "repo": "vladimiracunadev-create/video-transcript-studio",
+      "url": "https://github.com/vladimiracunadev-create/video-transcript-studio",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-bitcoin-defense",
+      "repo": "vladimiracunadev-create/rootcause-bitcoin-defense",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "artificial-intelligence-evolution-program",
+      "repo": "vladimiracunadev-create/artificial-intelligence-evolution-program",
+      "url": "https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "finance-and-banking-evolution-program",
+      "repo": "vladimiracunadev-create/finance-and-banking-evolution-program",
+      "url": "https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "multi-cloud-engineering-program",
+      "repo": "vladimiracunadev-create/multi-cloud-engineering-program",
+      "url": "https://github.com/vladimiracunadev-create/multi-cloud-engineering-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+      "repo": "vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+      "url": "https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "gabysql",
+      "repo": "vladimiracunadev-create/gabysql",
+      "url": "https://github.com/vladimiracunadev-create/gabysql",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-web-inspector",
+      "repo": "vladimiracunadev-create/rootcause-web-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-web-inspector",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "vladimiracunadev-create",
+      "repo": "vladimiracunadev-create/vladimiracunadev-create",
+      "url": "https://github.com/vladimiracunadev-create/vladimiracunadev-create",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "learning-path-datasets",
+      "repo": "vladimiracunadev-create/learning-path-datasets",
+      "url": "https://github.com/vladimiracunadev-create/learning-path-datasets",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "unikernel-labs",
+      "repo": "vladimiracunadev-create/unikernel-labs",
+      "url": "https://github.com/vladimiracunadev-create/unikernel-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-windows-inspector",
+      "repo": "vladimiracunadev-create/rootcause-windows-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-windows-inspector",
+      "default_branch": "master",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "framework-ecosystems-labs",
+      "repo": "vladimiracunadev-create/framework-ecosystems-labs",
+      "url": "https://github.com/vladimiracunadev-create/framework-ecosystems-labs",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "universal-api-orchestrator",
+      "repo": "vladimiracunadev-create/universal-api-orchestrator",
+      "url": "https://github.com/vladimiracunadev-create/universal-api-orchestrator",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "python-data-science-program",
+      "repo": "vladimiracunadev-create/python-data-science-program",
+      "url": "https://github.com/vladimiracunadev-create/python-data-science-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "proyectos-aws",
+      "repo": "vladimiracunadev-create/proyectos-aws",
+      "url": "https://github.com/vladimiracunadev-create/proyectos-aws",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "rootcause-qr-inspector",
+      "repo": "vladimiracunadev-create/rootcause-qr-inspector",
+      "url": "https://github.com/vladimiracunadev-create/rootcause-qr-inspector",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "architecture-built-environment-learning-program",
+      "repo": "vladimiracunadev-create/architecture-built-environment-learning-program",
+      "url": "https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "codex-skills-toolkit",
+      "repo": "vladimiracunadev-create/codex-skills-toolkit",
+      "url": "https://github.com/vladimiracunadev-create/codex-skills-toolkit",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "devtools-learning-suite",
+      "repo": "vladimiracunadev-create/devtools-learning-suite",
+      "url": "https://github.com/vladimiracunadev-create/devtools-learning-suite",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "id": "spherex-releases",
+      "repo": "vladimiracunadev-create/spherex-releases",
+      "url": "https://github.com/vladimiracunadev-create/spherex-releases",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    }
+  ]
+}

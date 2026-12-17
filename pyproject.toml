@@ -1,0 +1,9 @@
+[project]
+name = "state-of-knowledge-observatory"
+version = "0.1.0"
+description = "Observatorio federado de conocimiento, trabajo y oportunidades de Chile"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
