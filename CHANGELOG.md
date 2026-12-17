@@ -10,3 +10,6 @@
 - Catálogo de 78 repositorios públicos propios y cinco líneas preliminares.
 - Registro, análisis explicable, informes offline, planes, validación y cortes.
 - Metodología de investigación y operación de empleo/negocios en Chile.
+
+## 0.1.2 — 2026-12-17
+- Informe demo (datos sintéticos) publicado en GitHub Pages mediante .github/workflows/pages.yml.

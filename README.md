@@ -17,7 +17,7 @@
 [![Offline](https://img.shields.io/badge/informes-offline-222?style=flat-square)](docs/ARCHITECTURE.md)
 [![Privacidad](https://img.shields.io/badge/datos%20privados-fuera%20de%20Git-d73a49?style=flat-square)](SECURITY.md)
 
-[🧭 Por qué existe](#-por-qué-existe) · [⚡ Inicio rápido](#inicio-en-5-minutos-linux-chromeos-debian-macos-o-windows) · [🔗 Ecosistema](docs/ECOSISTEMA.md) · [📂 Documentación](docs/README.md) · [🧪 Método](docs/METHODOLOGY.md) · [📐 Datos](docs/DATA-CONTRACT.md) · [🇨🇱 Chile](docs/CHILE-OPERATIONS.md) · [🛡️ Seguridad](SECURITY.md) · [🗺️ Roadmap](ROADMAP.md)
+[🌐 Informe demo](https://vladimiracunadev-create.github.io/state-of-knowledge-observatory/) · [🧭 Por qué existe](#-por-qué-existe) · [⚡ Inicio rápido](#inicio-en-5-minutos-linux-chromeos-debian-macos-o-windows) · [🔗 Ecosistema](docs/ECOSISTEMA.md) · [📂 Documentación](docs/README.md) · [🧪 Método](docs/METHODOLOGY.md) · [📐 Datos](docs/DATA-CONTRACT.md) · [🇨🇱 Chile](docs/CHILE-OPERATIONS.md) · [🛡️ Seguridad](SECURITY.md) · [🗺️ Roadmap](ROADMAP.md)
 
 </div>
 
@@ -71,7 +71,7 @@ python3 -m observatory validate
 python3 -m observatory report --demo --as-of 2026-12-17 --output examples/demo-report
 ```
 
-Abre `examples/demo-report/index.html` en el navegador. En Windows usa `py -3` si no tienes `python3`. Con uv: `uv run --no-project python -m observatory validate`. No se requiere instalar el proyecto como paquete; se ejecuta desde su raíz.
+Abre `examples/demo-report/index.html` en el navegador o mira el [informe demo publicado](https://vladimiracunadev-create.github.io/state-of-knowledge-observatory/) (datos sintéticos, nada postulable). En Windows usa `py -3` si no tienes `python3`. Con uv: `uv run --no-project python -m observatory validate`. No se requiere instalar el proyecto como paquete; se ejecuta desde su raíz.
 
 ## Operación real (todos los datos personales fuera de Git)
 
